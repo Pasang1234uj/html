@@ -1,0 +1,14 @@
+<!DOCTYPE html>>
+<html>
+    <head>
+        <Title>html basic demo </Title>
+    <head>
+    <body> 
+        <h1>Welcome to HTML<html>
+        <p> This is a paragraph element. Html uses tags to mark up content.</p>
+        <img src = '' alt = "HTML LOGO" />
+        <a href = "https://www.w3schools.com/html/" > learn more about HTML</a>
+        <a href="./next.html">Next Page</a>
+
+    <body>     
+</html>
